@@ -10,8 +10,8 @@ from typing import Tuple, Optional
 # Импортируем базовые классы из v1
 from AbstractRobotControl import AbstractRobotControl
 # Импортируем классы из v2
-from robot import DifferentialDriveRobot # Замена DifferentialDriveRobotClass
-from Magnit_Class import HMC5883L         # Замена MagnetometerSensor
+from DifferentialDriveRobotClass import DifferentialDriveRobot # Замена DifferentialDriveRobotClass
+from MagnetometerSensor import HMC5883L         # Замена MagnetometerSensor
 from GyroscopeClass import GyroscopeClass # Гироскоп из v2
 
 

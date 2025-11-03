@@ -51,7 +51,7 @@ class DifferentialDriveRobot:
                 def stop(self): pass
         
         global GPIO
-        try:
+try:
             import RPi.GPIO as GPIO
         except ImportError:
             print("[Robot] !!! RPi.GPIO не найден. Используется заглушка !!!")

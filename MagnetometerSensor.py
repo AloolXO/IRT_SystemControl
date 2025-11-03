@@ -12,7 +12,7 @@ import time
 import sys
 import json
 import os
-# from robot import DifferentialDriveRobot # Заменено на заглушку
+from DifferentialDriveRobotClass import DifferentialDriveRobot # Заменено на заглушку
 
 # Заглушка для smbus, так как мы не на Raspberry Pi
 class SMBusDummy:
@@ -35,11 +35,11 @@ class DifferentialDriveRobotDummy:
     def set_speed(self, l, r): print(f"[Magnetometer] Dummy Robot: set_speed({l}, {r})")
     def stop(self): print("[Magnetometer] Dummy Robot: stop()")
     
-try:
-    from DifferentialDriveRobotClass import DifferentialDriveRobot
-except ImportError:
-    print("[Magnetometer] !!! DifferentialDriveRobotClass не найден. Используется заглушка !!!")
-    DifferentialDriveRobot = DifferentialDriveRobotDummy
+# try:
+#     from DifferentialDriveRobotClass import DifferentialDriveRobot
+# except ImportError:
+#     print("[Magnetometer] !!! DifferentialDriveRobotClass не найден. Используется заглушка !!!")
+#     DifferentialDriveRobot = DifferentialDriveRobotDummy
 
 
 class HMC5883L:
